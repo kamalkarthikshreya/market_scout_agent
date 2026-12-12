@@ -57,6 +57,8 @@ talent-market-scout --live-samples
 
 This runs the clear `Data Analyst, Bangalore` search with Adzuna country `in`, then the ambiguous `Engineer, Texas` search with country `us`; it pauses for your answers and resumes through the graph. Each output folder records the questions and answers plus a `provenance.md` identifying the live API attempt. The command requires both Adzuna credentials and replaces the corresponding sample folders; back up synthetic fixtures first if you want to keep them. OpenAI is optional; when absent, the jobs-tool arguments are taken from the plan rather than chosen by the model. For a single live request, use `--country in` or `--country us`; otherwise `ADZUNA_COUNTRY` from `.env` is used.
 
+The checked-in `samples/clear_request/` and `samples/ambiguous_request/` currently contain live Adzuna run outputs; provenance and run notes preserve API errors and limitations. A live API attempt does not guarantee every search call succeeded. Use `--sample` to replace these folders with explicitly synthetic offline fixtures.
+
 The run pauses for vague requests (for example, `Engineer` in `Texas`) and resumes with `Command(resume=...)` on the same in-memory `thread_id`. The CLI prints the thread ID and saves `samples/market_brief.json` and `samples/market_brief.md`. The checkpointer retains paused state only for the lifetime of the CLI process; it is not persistent across process restarts.
 
 Generate a clearly marked, synthetic sample without network access or credentials:
@@ -65,7 +67,7 @@ Generate a clearly marked, synthetic sample without network access or credential
 python -m talent_market_scout.cli --sample
 ```
 
-This writes both example runs under `samples/clear_request/` and `samples/ambiguous_request/`; each contains JSON, Markdown, `questions.md` with Q&A, and `provenance.md`. They use synthetic Austin backend-engineering fixtures and are clearly marked as non-live. Use `--live-samples` to replace them with genuine live requests. Change the output folder with `--output-dir`. Run tests with `python -m pytest`.
+This writes both example runs under `samples/clear_request/` and `samples/ambiguous_request/`; each contains JSON, Markdown, `questions.md` with Q&A, and `provenance.md`. They use synthetic Austin backend-engineering fixtures and are clearly marked as non-live. Use `--live-samples` to replace them with live API attempts. Change the output folder with `--output-dir`. Run tests with `python -m pytest`; tests explicitly disable Adzuna credentials so they never make live API calls.
 
 ## Analysis and confidence
 

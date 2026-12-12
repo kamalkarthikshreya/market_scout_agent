@@ -12,7 +12,7 @@ Adzuna is exposed as a LangChain `@tool` bound to the model when an OpenAI key i
 
 ## Failure modes and limitations
 
-Adzuna credentials and network access are required for live postings; API errors are recorded and transient failures receive at most two retries. The API returns a partial, time-sensitive sample; relevance matching is title/search-query based, and descriptions may be missing or noisy. Pay periods are inferred as annual for Adzuna results; unsupported currencies/periods or absent FX rates are excluded, and manually configured rates can be stale. Small samples and the outlook heuristic are directional—not measures of talent supply or time-to-hire. Bundled offline samples are synthetic, not evidence. MemorySaver does not survive process restart.
+Adzuna credentials and network access are required for live postings; API errors are recorded and transient failures receive at most two retries. The API returns a partial, time-sensitive sample; relevance matching is title/search-query based, and descriptions may be missing or noisy. Pay periods are inferred as annual for Adzuna results; unsupported currencies/periods or absent FX rates are excluded, and manually configured rates can be stale. Small samples and the outlook heuristic are directional—not measures of talent supply or time-to-hire. The checked-in sample folders currently contain live API attempts, with errors and limitations retained in provenance/run notes; `--sample` generates synthetic, non-evidence fixtures. MemorySaver does not survive process restart.
 
 ## What's next
 

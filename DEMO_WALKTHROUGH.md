@@ -8,7 +8,7 @@
 - Add Adzuna credentials to `.env`; optionally add `OPENAI_API_KEY` to demonstrate model-selected tool arguments and model-backed structured output.
 - From the project folder, start `talent-market-scout --live-samples`. It runs the clear Bangalore request first, then pauses on the ambiguous Texas request. Record the live run, or have the terminal ready at that pause so network latency does not derail the timing.
 - Answer the questions with a specific role, city, and seniority. Confirm both sample folders have current JSON and Markdown outputs.
-- Keep `.env`, keys, and the assessment PDF off-screen. Clearly call the bundled Austin fixtures synthetic; never describe them as live results.
+- Keep `.env`, keys, and the assessment PDF off-screen. The checked-in sample folders are live Adzuna API attempts; inspect their provenance and run notes, including any API errors. If you generate examples with `--sample`, call those Austin fixtures synthetic, never live results.
 
 ## Timed recording script
 
@@ -46,7 +46,7 @@
 
 **Screen:** Show each folder’s `provenance.md`, then the test command/output.
 
-**Say:** “Coverage, missing pay, and FX rates can affect the results. The Austin fixtures are synthetic; check provenance before calling a run live. Tests pass.”
+**Say:** “Coverage, pay disclosure, and FX rates can shift results. These samples are live API attempts; offline Austin fixtures are synthetic. The test suite is isolated from live calls.”
 
 ## Recording safety
 

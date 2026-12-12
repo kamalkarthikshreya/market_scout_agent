@@ -1,29 +1,27 @@
 # Talent Market Brief
 
-The search found 12 unique postings for Senior Backend Engineer in Austin, TX. Pay was disclosed in 100% of postings, with the normalized middle-50% annual band at USD 154,250–168,500.
+The search found 50 unique postings for Data Analyst in Bangalore. Pay was disclosed in 8% of postings, with the normalized middle-50% annual band at INR 1,132,500–1,737,500.
 
 ## Insights
 
-### Demand & volume — Medium confidence (12 postings)
-Found 12 unique postings; 12 were posted in the last 30 days. Top employers by posting count: Northstar Labs (3), Cedar Analytics (3), Pinecone Systems (2).
+### Demand & volume — High confidence (50 postings)
+Found 50 unique postings; 50 were posted in the last 30 days. Top employers by posting count: Natwest Group (4), Infosys Limited (2), Novo Nordisk (2).
 
-### Compensation — Medium confidence (12 postings)
-12 of 12 postings disclosed pay (100%); 12 could be normalized to USD annually. Median annual midpoint: USD 161,000; middle 50%: USD 154,250–168,500.
+### Compensation — Low confidence (4 postings)
+4 of 50 postings disclosed pay (8%); 4 could be normalized to INR annually. Median annual midpoint: INR 1,575,000; middle 50%: INR 1,132,500–1,737,500.
 
-### Skills — Medium confidence (12 postings)
-Most requested skills: Python (9), PostgreSQL (6), AWS (5), Docker (4), Kubernetes (3).
+### Skills — High confidence (50 postings)
+Most requested skills: SQL (6), Python (5), AWS (2), Azure (2), Excel (1).
 
 ## Recommendations
-- **Suggested title:** Senior Backend Engineer
-- **Salary band:** USD 154,250–168,500 annually (middle 50%)
-- **Lead skills:** Python, PostgreSQL, AWS, Docker, Kubernetes
+- **Suggested title:** Data Analyst
+- **Salary band:** INR 1,132,500–1,737,500 annually (middle 50%)
+- **Lead skills:** SQL, Python, AWS, Azure, Excel
 
 ## Hiring outlook
-**Favourable** — The sample shows a measurable but moderate pool of matching openings.
+**Competitive** — A large set of matching openings indicates active employer demand and likely competition for talent.
 
 ## Run notes
-- **Postings analysed:** 12
-- **Assumptions:**
-  - Illustrative synthetic data; this is not a live market report.
+- **Postings analysed:** 50
 - **Limitations:**
-  - Illustrative synthetic data; not sourced from a live jobs API.
+  - Search warning: Adzuna returned HTTP 503.

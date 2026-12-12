@@ -1,45 +1,45 @@
 {
-  "summary": "The search found 12 unique postings for Backend Engineer in Austin, TX. Pay was disclosed in 100% of postings, with the normalized middle-50% annual band at USD 154,250–168,500.",
+  "summary": "The search found 50 unique postings for Software Engineer in Austin, TX. Pay was disclosed in 100% of postings, with the normalized middle-50% annual band at USD 127,480–188,928.",
   "insights": [
     {
       "dimension": "Demand & volume",
-      "finding": "Found 12 unique postings; 12 were posted in the last 30 days. Top employers by posting count: Northstar Labs (3), Cedar Analytics (3), Pinecone Systems (2).",
-      "confidence": "Medium",
-      "posting_count": 12
+      "finding": "Found 50 unique postings; 50 were posted in the last 30 days. Top employers by posting count: Oracle (16), Oracle Corporation (3), Maximus (3).",
+      "confidence": "High",
+      "posting_count": 50
     },
     {
       "dimension": "Compensation",
-      "finding": "12 of 12 postings disclosed pay (100%); 12 could be normalized to USD annually. Median annual midpoint: USD 161,000; middle 50%: USD 154,250–168,500.",
-      "confidence": "Medium",
-      "posting_count": 12
+      "finding": "50 of 50 postings disclosed pay (100%); 50 could be normalized to USD annually. Median annual midpoint: USD 154,718; middle 50%: USD 127,480–188,928.",
+      "confidence": "High",
+      "posting_count": 50
     },
     {
       "dimension": "Skills",
-      "finding": "Most requested skills: Python (9), PostgreSQL (6), AWS (5), Docker (4), Kubernetes (3).",
-      "confidence": "Medium",
-      "posting_count": 12
+      "finding": "Most requested skills: SQL (4), Java (3), React (2), AWS (1), Terraform (1).",
+      "confidence": "High",
+      "posting_count": 50
     }
   ],
   "recommendations": {
-    "suggested_job_title": "Backend Engineer",
-    "salary_band": "USD 154,250–168,500 annually (middle 50%)",
+    "suggested_job_title": "Software Engineer",
+    "salary_band": "USD 127,480–188,928 annually (middle 50%)",
     "top_skills_to_lead_with": [
-      "Python",
-      "PostgreSQL",
+      "SQL",
+      "Java",
+      "React",
       "AWS",
-      "Docker",
-      "Kubernetes"
+      "Terraform"
     ]
   },
   "hiring_outlook": {
-    "rating": "Favourable",
-    "reason": "The sample shows a measurable but moderate pool of matching openings."
+    "rating": "Competitive",
+    "reason": "A large set of matching openings indicates active employer demand and likely competition for talent."
   },
   "run_notes": {
     "clarifying_qa": [
       {
         "question": "What kind of Engineer do you need (for example, backend, data, or platform)?",
-        "answer": "Backend Engineer"
+        "answer": "Software Engineer"
       },
       {
         "question": "Which city or metro area in Texas should I use, or should I search the whole region?",
@@ -50,12 +50,8 @@
         "answer": "Senior"
       }
     ],
-    "postings_analysed": 12,
-    "assumptions": [
-      "Illustrative synthetic data; this is not a live market report."
-    ],
-    "limitations": [
-      "Illustrative synthetic data; not sourced from a live jobs API."
-    ]
+    "postings_analysed": 50,
+    "assumptions": [],
+    "limitations": []
   }
 }
